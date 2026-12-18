@@ -198,3 +198,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full contribution guide.
 
 <!-- handsoff-issue-378 -->
 - #378: Verify escrow release rejects a second settlement invocation
+
+<!-- handsoff-issue-381 -->
+- #381: Verify factory deployment with production Split initialization arguments
